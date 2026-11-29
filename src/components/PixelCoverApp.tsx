@@ -3,7 +3,6 @@
 import { useEffect, useState } from "react";
 import { siteCopy, type Language } from "./copy";
 import { Editor } from "./editor/Editor";
-import { AdRail } from "./site/AdRail";
 import { FaqSection } from "./site/FaqSection";
 import { HeroSection } from "./site/HeroSection";
 import { HowItWorks, TrustBanner } from "./site/HowItWorks";
@@ -56,8 +55,6 @@ export function PixelCoverApp() {
   return (
     <div className={`app-shell ${isLightTheme ? "theme-light" : ""}`}>
       <div className="grain" aria-hidden="true" />
-      <AdRail side="left" label={copy.ad.left} />
-      <AdRail side="right" label={copy.ad.right} />
 
       <div className="page-wrap">
         <SiteHeader

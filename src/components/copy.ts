@@ -10,7 +10,6 @@ export const siteCopy = {
     privacy: "브라우저에서 안전하게 처리",
     menu: "메뉴 열기",
     closeMenu: "메뉴 닫기",
-    ad: { left: "왼쪽 광고 영역", right: "오른쪽 광고 영역" },
     heroTitle: ["사진 속 민감한 부분을", "깔끔하게 가려보세요."],
     heroDescription: [
       "설치 없이 바로 시작하는 이미지 개인정보 보호 도구.",
@@ -55,7 +54,6 @@ export const siteCopy = {
     privacy: "Processed in your browser",
     menu: "Open menu",
     closeMenu: "Close menu",
-    ad: { left: "Left ad space", right: "Right ad space" },
     heroTitle: ["Hide sensitive details", "in your photos."],
     heroDescription: [
       "Edit photos for privacy with nothing to install.",
